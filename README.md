@@ -2,7 +2,7 @@
 
 Where AI Meets the Art of Learning.
 
-1970 Classroom is a virtual learning platform that brings the atmosphere of a traditional lecture hall together with modern AI-powered technology.
+Olden Era is a virtual learning platform that brings the atmosphere of a traditional lecture hall together with modern AI-powered technology.
 
 Inspired by the character and elegance of vintage academic institutions, the platform is designed for professors, tutors, educators, students, and independent learners anywhere in the world.
 
@@ -12,9 +12,9 @@ The goal is simple:
 
 ---
 
-✨ What Is 1970 Classroom?
+✨ What Is Olden Era?
 
-1970 Classroom provides a digital environment where teachers can create and host their own virtual classrooms and students can join from anywhere.
+Olden Era provides a digital environment where teachers can create and host their own virtual classrooms and students can join from anywhere.
 
 Instead of feeling like another generic video-conferencing application, the platform combines modern classroom functionality with a distinctive vintage academic experience.
 
