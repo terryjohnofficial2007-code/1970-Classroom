@@ -107,7 +107,7 @@ Create a classroom, invite your learners and build your own learning community.
 
 🏛️ The Vision
 
-1970 Classroom is only the beginning.
+Olden Era is only the beginning.
 
 The long-term vision is to develop a global learning environment where people can:
 
@@ -128,7 +128,7 @@ One platform. Many classrooms. A world of knowledge.
 
 🚀 Project Status
 
-1970 Classroom is an evolving project.
+Olden Era is an evolving project.
 
 New features, improvements and experiments are being developed as the platform grows.
 
@@ -136,9 +136,9 @@ The project is also an exploration of what happens when AI-assisted development,
 
 ---
 
-💡 Why 1970?
+💡 Why Olden Era?
 
-The name represents the visual and philosophical direction of the project rather than an attempt to recreate education exactly as it existed in the 1970s.
+The name represents the visual and philosophical direction of the project rather than an attempt to recreate education exactly as it existed in the 1970s and how it does in the world of Ai
 
 It is a meeting point between the atmosphere of the past and the technology of the future.
 
