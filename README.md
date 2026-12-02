@@ -1,4 +1,4 @@
-🏛️ 1970 Classroom
+🏛️ Olden Era
 
 Where AI Meets the Art of Learning.
 
