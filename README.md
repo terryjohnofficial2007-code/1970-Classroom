@@ -36,7 +36,7 @@ Current features include:
 
 🌍 Built for Everyone
 
-1970 Classroom isn't intended to belong to one university or one institution.
+Olden Era isn't intended to belong to one university or one institution.
 
 A professor can use it to teach a university class.
 
@@ -66,7 +66,7 @@ Books, lecture halls, blackboards, academic traditions and timeless ideas.
 The new:
 Artificial intelligence, virtual classrooms, global connectivity and modern software.
 
-1970 Classroom brings the two together.
+Olden Era brings the two together.
 
 «Tradition in spirit. Innovation in practice.»
 
